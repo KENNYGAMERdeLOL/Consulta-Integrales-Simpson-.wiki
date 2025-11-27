@@ -64,3 +64,14 @@ Se implementa una función dedicada al cálculo del error.
 
         valorObtenido (numérico): El resultado de la función integracion.
 
+Referencias Bibliográficas
+
+Chapra, S. C., & Canale, R. P. (2015). Métodos Numéricos para Ingenieros (7ma Edición). McGraw-Hill.
+
+Stewart, J. (2018). Cálculo de varias variables. Trascendentes tempranas (7ma Edición). Cengage Learning.
+
+freeCodeCamp. (2021). La regla de Simpson: la fórmula y cómo funciona.
+
+Catedra Metodos Numericos I. Regla de Simpson de 1/3. (WordPress).
+
+ 
