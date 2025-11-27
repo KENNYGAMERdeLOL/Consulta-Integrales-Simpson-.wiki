@@ -19,10 +19,9 @@ La función integracion está diseñada como una Función de Orden Superior, ya 
 📝 Fórmula de Simpson 1/3 Simple
 
 La aproximación se calcula mediante la siguiente fórmula:
-∫ab​f(x)dx≅(b−a)6f(a)+4f(x)+f(b)​
 
-Donde:
-x=2a+b​
+![Sin título](https://github.com/user-attachments/assets/36e06ede-d16f-40dc-bce4-7dd0f23e79f4)
+
 
  Diseño de la Función integracion
 
@@ -55,7 +54,9 @@ Se implementa una función dedicada al cálculo del error.
     Nombre de la Función: (Sugerido: calcular_error o similar).
 
     Fórmula del Error: El error absoluto se calcula como el valor absoluto de la diferencia entre el valor esperado (exacto) y el valor obtenido por la aproximación:
-    Error=∣valorEsperado−valorObtenido∣
+  
+![Sin título](https://github.com/user-attachments/assets/ecda9b43-8ce5-46c9-8897-eebb1102dfd4)
+
 
     Parámetros que Recibe: La función recibe dos parámetros:
 
